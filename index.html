@@ -4,35 +4,93 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mi CV Web - Jesús Oswaldo Vega Tona</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>Jesús Oswaldo Vega Tona</h1>
-        <p>Desarrollador Web y Móvil | Ciudad Obregón</p>
+    <header class="hero">
+        <h1 class="nombre-destacado">Jesús Oswaldo Vega Tona</h1>
+        <p class="subtitulo-elegante">Ingeniero de Software | Desarrollo Web y Móvil</p>
+        <div class="linea-decorativa"></div>
     </header>
 
     <main>
-        <section class="seccion-cv">
-            <h2>Perfil Profesional</h2>
-            <p>Estudiante de la Universidad Tecnológica del Sur de Sonora (UTS) enfocado en el desarrollo de soluciones web y aplicaciones móviles. Capaz de integrar interfaces gráficas funcionales con bases de datos relacionales y lógica de servidor.</p>
+        <section class="seccion-cv capitulo">
+            <h2><span class="num-cap">01.</span> Perfil Profesional</h2>
+            <p>¡Hola! Soy Jesús. Como estudiante de la Universidad Tecnológica del Sur de Sonora (UTS)</p>
+            <p>Soy estudiante de ingeniería enfocado en construir soluciones de software robustas y escalables. Capaz de integrar interfaces gráficas intuitivas con bases de datos relacionales y no relacionales, aplicando buenas prácticas de desarrollo y control de versiones para el trabajo en equipo.</p>
         </section>
 
-        <section class="seccion-cv">
-            <h2>Habilidades Técnicas</h2>
-            <ul>
-                <li><strong>Desarrollo Backend:</strong> .NET, PostgreSQL, desarrollo de funciones en PL/pgSQL.</li>
-                <li><strong>Desarrollo Frontend:</strong> Angular, HTML5, CSS3, JavaScript.</li>
-                <li><strong>Desarrollo Móvil:</strong> Kotlin y Android Studio.</li>
-                <li><strong>Diseño y Prototipado:</strong> Moqups, Canva.</li>
-            </ul>
+        <section class="seccion-cv capitulo">
+            <h2><span class="num-cap">02.</span> Stack Tecnológico</h2>
+            <div class="habilidades-grid">
+                <!-- Se agrega la clase interactiva y el data-tech -->
+                <div class="skill-tag interactivo" data-tech="postgresql">PostgreSQL</div>
+                <div class="skill-tag interactivo" data-tech="net">.NET</div>
+                <div class="skill-tag interactivo" data-tech="angular">Angular</div>
+                <div class="skill-tag interactivo" data-tech="kotlin">Kotlin</div>
+                <div class="skill-tag interactivo" data-tech="nodejs">Node.js</div>
+                <div class="skill-tag interactivo" data-tech="csharp">C#</div>
+                <div class="skill-tag interactivo" data-tech="maui">.NET MAUI</div>
+                <div class="skill-tag interactivo" data-tech="git">Git / GitHub</div>
+            </div>
+
+            <!-- Caja donde aparecerá la descripción -->
+            <div id="info-tech-box" class="caja-informacion">
+                <p id="info-tech-text">&gt; Selecciona una tecnología para ver los detalles.</p>
+            </div>
         </section>
 
-        <section class="seccion-cv">
-            <h2>Proyectos Destacados</h2>
-            <ul>
-                <li><strong>Dunaroma:</strong> Plataforma e-commerce desarrollada con Angular y .NET. Incluye una base de datos PostgreSQL con lógica automatizada para asegurar que el stock de los productos se reste correctamente al confirmar una compra.</li>
-                <li><strong>Criptógrafo App:</strong> Aplicación móvil en Kotlin que evalúa características seleccionadas mediante RadioGroups y CheckBoxes, ajustando dinámicamente los adjetivos según el género seleccionado en el resultado final.</li>
+        <!--Practicas-->
+        <section class="seccion-cv capitulo">
+            <h2><span class="num-cap">03.</span> Experiencia Práctica</h2>
+            <article class="proyecto">
+                <h3>📱 Criptógrafo App</h3>
+                <p class="tech-usada">&gt; Tecnologías: Kotlin, Android Studio</p>
+                <p>Aplicación móvil nativa para Android. Cuenta con una interfaz dinámica que evalúa características mediante RadioGroups y CheckBoxes, procesando la lógica interna para ajustar los resultados según las interacciones del usuario.</p>
+            </article>
+            
+            <article class="proyecto">
+                <h3>📖 Plataforma Educativa MVM</h3>
+                <p class="tech-usada">&gt; Tecnologías: Desarrollo Web</p>
+                <p>Sitio web interactivo enfocado en la ciberseguridad. Su propósito es exponer de manera didáctica las vulnerabilidades del OWASP Top 10, detallando los riesgos asociados a cada brecha y documentando las mejores prácticas de código para prevenirlas.</p>
+            </article>
+            
+            <article class="proyecto">
+                <h3>🛡️ Sistema de Seguridad y API (OWASP Top 10)</h3>
+                <p class="tech-usada">&gt; Tecnologías: .NET (C#), Angular</p>
+                <p>Desarrollo de una API REST segura (SeguridadApiProfesional) consumida por una interfaz frontend (SeguridadAngularProfesional). El sistema está diseñado implementando defensas, validaciones y protocolos de seguridad basados estrictamente en la prevención de las vulnerabilidades del OWASP Top 10.</p>
+            </article>
+        </section>
+
+        <!--Destacados-->
+        <section class="seccion-cv capitulo">
+            <h2><span class="num-cap">04.</span> Proyectos Destacados</h2>
+            <article class="proyecto">
+                <h3>🏫 Instituto Tecnológico de Sonora (ITSON)</h3>
+                <p class="tech-usada">&gt; Prácticas - Desarrollo Móvil | Admisiones</p>
+                <p>Participación en la creación y desarrollo de una aplicación móvil enfocada en agilizar y optimizar el proceso de admisiones para los nuevos estudiantes aspirantes.</p>
+            </article>
+            
+            <article class="proyecto">
+                <h3>🛒 Plataforma E-commerce (Dunaroma)</h3>
+                <p class="tech-usada">&gt; Tecnologías: Angular, .NET, PostgreSQL</p>
+                <p>Desarrollo de un sistema de comercio electrónico. Implementación de bases de datos relacionales y diseño de lógica automatizada en el backend para la gestión precisa de inventario en tiempo real durante el procesamiento de compras.</p>
+            </article>
+            
+            <article class="proyecto">
+                <h3>🏋️‍♂️ App de Gestión para Gimnasio</h3>
+                <p class="tech-usada">&gt; Tecnologías: .NET MAUI, C#</p>
+                <p>Aplicación móvil multiplataforma orientada a mejorar la experiencia de los clientes de un gimnasio. Integra módulos para la visualización de rutinas de ejercicios personalizadas, gestión del estado de membresías, ubicación de sucursales y consulta de horarios para actividades.</p>
+            </article>
+        </section>
+
+        <section class="seccion-cv capitulo">
+            <h2><span class="num-cap">05.</span> Enlaces y Contacto</h2>
+            <ul style="list-style: none; padding-left: 0; font-family: 'Fira Code', monospace; line-height: 2;">
+                <li><span style="color: #03DAC6;">&gt; ✉️ Correo:</span>oswaldovega756@gmail.com</li>
+                <li><span style="color: #03DAC6;">&gt; 💻 GitHub:</span> <a href="https://github.com/vegatona" target="_blank" style="color: #E0E0E0; text-decoration: none;">https://github.com/vegatona</a></li>
+                <li><span style="color: #03DAC6;">&gt; 📍 Ubicación:</span> Ciudad Obregón, Sonora</li>
             </ul>
         </section>
     </main>
